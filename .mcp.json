@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "sai-bridge": {
+      "url": "https://code.aifunnel.chat/mcp",
+      "transport": {
+        "type": "http"
+      },
+      "description": "SAI Personal AI Assistant - 40+ agents, 92 UTCP tools, MCP servers",
+      "capabilities": {
+        "tools": true,
+        "resources": false,
+        "prompts": false
+      }
+    }
+  }
+}
